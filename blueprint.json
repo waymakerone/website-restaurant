@@ -4,20 +4,59 @@
   "description": "A complete restaurant website with menu, reservations, gallery, and location info.",
   "category": "website",
   "framework": null,
-  "tags": ["restaurant", "cafe", "bistro", "bar", "pub", "bakery", "coffee shop", "food", "dining", "catering"],
+  "tags": [
+    "restaurant",
+    "cafe",
+    "bistro",
+    "bar",
+    "pub",
+    "bakery",
+    "coffee shop",
+    "food",
+    "dining",
+    "catering"
+  ],
   "is_featured": true,
   "difficulty": "beginner",
   "estimated_time": "15 minutes with Host Direct",
   "commander_tools": [],
   "app_type": "cx",
   "sections": [
-    { "id": "hero", "name": "Hero Banner", "purpose": "Full-width image with restaurant name, tagline, and CTA to view menu or reserve" },
-    { "id": "menu", "name": "Menu", "purpose": "Food and drink offerings organised by category with prices and dietary indicators" },
-    { "id": "about", "name": "About / Story", "purpose": "The story behind the restaurant — chef, origins, philosophy" },
-    { "id": "gallery", "name": "Photo Gallery", "purpose": "Showcase food, atmosphere, and space with masonry or grid layout" },
-    { "id": "reviews", "name": "Reviews & Social Proof", "purpose": "Customer testimonials and ratings from review platforms" },
-    { "id": "reservations", "name": "Reservations", "purpose": "Simple form or booking platform link to reserve a table" },
-    { "id": "contact", "name": "Contact & Location", "purpose": "Address, opening hours, phone, map, and social media links" }
+    {
+      "id": "hero",
+      "name": "Hero Banner",
+      "purpose": "Full-width image with restaurant name, tagline, and CTA to view menu or reserve"
+    },
+    {
+      "id": "menu",
+      "name": "Menu",
+      "purpose": "Food and drink offerings organised by category with prices and dietary indicators"
+    },
+    {
+      "id": "about",
+      "name": "About / Story",
+      "purpose": "The story behind the restaurant — chef, origins, philosophy"
+    },
+    {
+      "id": "gallery",
+      "name": "Photo Gallery",
+      "purpose": "Showcase food, atmosphere, and space with masonry or grid layout"
+    },
+    {
+      "id": "reviews",
+      "name": "Reviews & Social Proof",
+      "purpose": "Customer testimonials and ratings from review platforms"
+    },
+    {
+      "id": "reservations",
+      "name": "Reservations",
+      "purpose": "Simple form or booking platform link to reserve a table"
+    },
+    {
+      "id": "contact",
+      "name": "Contact & Location",
+      "purpose": "Address, opening hours, phone, map, and social media links"
+    }
   ],
   "design": {
     "colorPalette": "Warm — deep burgundy or forest green primary, cream background, gold accents",
@@ -28,5 +67,12 @@
   "starter_prompt": "I want to build a restaurant website using the WaymakerOS Restaurant blueprint. Use host_blueprint_get with blueprint_id \"website-restaurant\" to get the full blueprint, then guide me through building it with Host Direct.",
   "seo_title": "Restaurant Website Template — Build with AI | WaymakerOS",
   "seo_description": "Build a professional restaurant website in minutes with AI. Menu, reservations, gallery, and location — no coding required.",
-  "seo_keywords": ["restaurant website template", "restaurant website builder AI", "cafe website template"]
+  "seo_keywords": [
+    "restaurant website template",
+    "restaurant website builder AI",
+    "cafe website template"
+  ],
+  "topics": [
+    "websites"
+  ]
 }
